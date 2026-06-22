@@ -4,8 +4,8 @@ A small demo project for learning Git and GitHub workflows.
 
 ## Features
 
-- Simple greting function
-- Basic caluclation utilities
+- Simple greeting function
+- Basic calculation utilities
 
 ## Usage
 
@@ -17,4 +17,4 @@ greet("World")  # prints: Hello, World!
 
 ## Contributing
 
-Pull requets welcome!
+Pull requests welcome!
